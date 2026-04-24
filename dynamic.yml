@@ -1,0 +1,4 @@
+tls:
+  certificates:
+    - certFile: /certs/local/local.crt
+      keyFile:  /certs/local/local.key
